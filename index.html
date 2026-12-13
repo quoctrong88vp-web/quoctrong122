@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - Lưu Quang City</title>
+    <style>
+        body { display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f4f4f4; margin: 0; font-family: sans-serif; }
+        .login-box { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); text-align: center; width: 300px; }
+        input { width: 100%; padding: 12px; margin: 15px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background: #2d6a4f; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #1b4332; }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Nhập Mã Truy Cập</h2>
+        <input type="password" id="code" placeholder="Nhập mã của bạn">
+        <button onclick="checkCode()">Đăng nhập</button>
+        <p id="message" style="color: red; margin-top: 15px;"></p>
+    </div>
+
+    <script>
+        // Danh sách mã cố định trực tiếp trong file
+        const validCodes = [
+            "quang2026", "minh2026", "khang2026", "dung2026", 
+            "hai2026", "chung2026", "duongg2026", "luan2026"
+        ];
+
+        function checkCode() {
+            const codeInput = document.getElementById('code').value.trim();
+            const message = document.getElementById('message');
+
+            if (validCodes.includes(codeInput)) {
+                // Chuyển hướng nếu mã đúng
+                window.location.href = 'trangchu.html';
+            } else {
+                message.innerText = 'Mã không đúng, vui lòng thử lại!';
+            }
+        }
+    </script>
+</body>
+</html>

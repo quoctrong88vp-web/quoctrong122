@@ -1,0 +1,23 @@
+{
+  "do-hung-dung": [],
+  "ngo-minh-quang": [],
+  "nguyen-tan-khang": [
+    {
+      "url": "../images/uploads/nguyen-tan-khang-1797142005211-cd3e5fec.jpg",
+      "alt": "nguyen-tan-khang - Ảnh VIP",
+      "createdAt": "2026-12-13T06:06:45.249Z"
+    },
+    {
+      "url": "../images/uploads/nguyen-tan-khang-1797147513310-54a66964.jpg",
+      "alt": "nguyen-tan-khang - Ảnh VIP",
+      "createdAt": "2026-12-13T07:38:33.314Z"
+    }
+  ],
+  "nguyen-ngoc-duongg": [
+    {
+      "url": "../images/uploads/nguyen-ngoc-duongg-1797146712674-b622c780.jpg",
+      "alt": "nguyen-ngoc-duongg - Ảnh VIP",
+      "createdAt": "2026-12-13T07:25:12.683Z"
+    }
+  ]
+}
